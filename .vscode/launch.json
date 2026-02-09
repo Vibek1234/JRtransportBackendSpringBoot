@@ -1,0 +1,31 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "JrTransportManagementApplication",
+      "request": "launch",
+      "mainClass": "com.transport.management.JrTransportManagementApplication",
+      "projectName": "management-backend"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-TransportManagementApplication<management-backend>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.transport.management.JrTransportManagementApplication",
+      "projectName": "management-backend",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    },
+    {
+      "type": "java",
+      "name": "Spring Boot-JrTransportManagementApplication<management-backend>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.transport.management.JrTransportManagementApplication",
+      "projectName": "management-backend",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
